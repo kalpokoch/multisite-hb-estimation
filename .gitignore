@@ -1,0 +1,12 @@
+# data, caches, outputs and model files are not part of the repository
+data/
+cache/
+outputs/
+*.pth
+*.pt
+*.npy
+*.npz
+*.ipynb
+__pycache__/
+*.pyc
+.ipynb_checkpoints/

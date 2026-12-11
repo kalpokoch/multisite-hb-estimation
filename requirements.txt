@@ -1,0 +1,12 @@
+torch>=2.4
+torchvision>=0.19
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python-headless
+pillow
+matplotlib
+seaborn
+shapely
+ultralytics>=8.4
